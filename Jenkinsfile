@@ -1,7 +1,7 @@
 pipeline {
   agent any
   environment {
-    APP_HOST = 'ubuntu@<APP_PRIVATE_IP>'
+    APP_HOST = 'ubuntu@172.31.35.132'
     APP_DIR  = '/home/ubuntu/app'
     SSH_OPTS = '-o StrictHostKeyChecking=no'
   }
